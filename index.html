@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Currículo - Paola Luiza</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            background: #ffffff;
+            margin: 20px auto;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+
+        h2 {
+            color: #34495e;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        p, li {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .contact {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        .btn-pdf {
+            background-color: #3498db;
+            color: white;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        .btn-pdf:hover {
+            background-color: #2980b9;
+        }
+
+        /* Esconde o botão no PDF */
+        @media print {
+            .btn-pdf {
+                display: none;
+            }
+            body {
+                background: white;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <button class="btn-pdf" onclick="gerarPDF()">📄 Baixar currículo em PDF</button>
+
+    <h1>Paola Luiza</h1>
+    <p><strong>Engenheira de Software (em formação)</strong></p>
+
+    <div class="contact">
+        <p>📞 (37) 98828-5580</p>
+        <p>📍 Av. São João - Bairro de Lourdes</p>
+        <p>✉️ lemosspr@gmail.com</p>
+    </div>
+
+    <h2>Sobre Mim</h2>
+    <p>
+        Profissional de TI júnior com competências em programação básica, segurança da informação
+        e suporte técnico em hardware e software, buscando oportunidade para desenvolvimento
+        profissional e aplicação prática dos conhecimentos adquiridos.
+    </p>
+
+    <h2>Formação</h2>
+    <ul>
+        <li><strong>Faculdade Anhanguera (2024 - 2028)</strong> – Engenharia de Software (Cursando)</li>
+        <li><strong>SENAI (2026 - 2028)</strong> – Técnico em Edificações (Cursando)</li>
+    </ul>
+
+    <h2>Experiência</h2>
+    <ul>
+        <li><strong>Hospital H.M.G - Itaúna (2023 - 2026)</strong> – Assistente de TI</li>
+        <li><strong>Hospital H.M.G - Itaúna (2023)</strong> – Secretaria Administrativa</li>
+    </ul>
+
+    <h2>Conhecimentos Técnicos</h2>
+    <ul>
+        <li>Pacote Office e Windows</li>
+        <li>Governança de TI e LGPD</li>
+        <li>Banco de Dados (PostgreSQL, MySQL)</li>
+        <li>Programação Web (HTML, CSS, JavaScript, Python)</li>
+        <li>Power BI + IA</li>
+        <li>Cibersegurança (em andamento)</li>
+    </ul>
+
+    <h2>Habilidades</h2>
+    <ul>
+        <li>Suporte técnico em hardware e software</li>
+        <li>Instalação e configuração de sistemas</li>
+        <li>Help Desk</li>
+        <li>Noções de redes</li>
+        <li>Backup e organização de dados</li>
+    </ul>
+
+    <h2>Idiomas</h2>
+    <ul>
+        <li>Português – Nativo</li>
+        <li>Inglês – Intermediário</li>
+    </ul>
+
+</div>
+
+<script>
+function gerarPDF() {
+    window.print();
+}
+</script>
+
+</body>
+</html>
